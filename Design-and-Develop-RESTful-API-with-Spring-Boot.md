@@ -19,14 +19,16 @@
 ***
 
 ## RESTful API
-* API Search product by keyword
-* API Product detail
+* API Auth
+* API Track Location
+* API Cash
 
 
 | Method | Url                             |     Description    | Sample Valid Request Body | Sample Valid Response Body |
 |--------|---------------------------------|:------------------:|---------------------------|----------------------------|
-| Get    | /api/v1/products/keyword/{keyword}       | ค้นหา product by keyword |                      |  [{ "id": 01, "name": "POCA SHOE NMD Sneakers Fashion รองเท้า ลำลอง ผ้าใบ", "price": "1900", "salesPrice": "399", satisfiedScore: "3.5", "quantity": "70", "originalAddress": { "provinceCode": "01" }, ...]  |
-| Get    | /api/v1/products/{productID}    |  เรียก product detail by productID    |                  | { "id": 01, "name": "POCA SHOE NMD Sneakers Fashion รองเท้า ลำลอง ผ้าใบ", "price": "1900", "salesPrice": "399", satisfiedScore: "3.5", "quantity": "70", "originalAddress": { "label": "30/167", "postalCode": "12110", "provinceCode": "01", "districtCode": "0116", "subDistrictCode": "011601" }, "description": "สวมใส่สบาย", "size": "30", "sizeUnit": "cm"} |
+| Get    | /api/v1/auth       | ตรวจสอบสิทธิในการเข้าถึง dashboard |  { "token": "1234abcd"}    |  [ data: {"isAuth": true}]  |
+| Get    | /api/v1/track-locations    |  เรียกดู location ของรถขนส่งเงินทั้งหมด    |                  | [{ "id": 01, "location": { "label": "30/167", "postalCode": "12110", "provinceCode": "01", "districtCode": "0116", "subDistrictCode": "011601" }, "createdAt": "2022-03-20T20:13:19+07:00"}, ...] |
+| Update    | /api/v1/cash/{branchID}    |  อัพเดทจำนวนเงินสดที่เข้าสำนักงานใหญ่ จากสาขาย่อย (branch) ต่างๆ   |                  | [{ "id": 01, "location": {"latitude": "13.898195", "Longitude": "100.608626"}, "createdAt": "2022-03-20T20:13:19+07:00"}, ...] |
 
 
 
