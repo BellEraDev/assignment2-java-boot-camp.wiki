@@ -27,8 +27,8 @@
 | Method | Url                             |     Description    | Sample Valid Request Body | Sample Valid Response Body |
 |--------|---------------------------------|:------------------:|---------------------------|----------------------------|
 | Get    | /api/v1/auth       | ตรวจสอบสิทธิในการเข้าถึง dashboard |  { "token": "1234abcd"}    |  [ data: {"isAuth": true}]  |
-| Get    | /api/v1/track-locations    |  เรียกดู location ของรถขนส่งเงินทั้งหมด    |                  | [{ "id": 01, "location": { "label": "30/167", "postalCode": "12110", "provinceCode": "01", "districtCode": "0116", "subDistrictCode": "011601" }, "createdAt": "2022-03-20T20:13:19+07:00"}, ...] |
-| Update    | /api/v1/cash/{branchID}    |  อัพเดทจำนวนเงินสดที่เข้าสำนักงานใหญ่ จากสาขาย่อย (branch) ต่างๆ   |                  | [{ "id": 01, "location": {"latitude": "13.898195", "Longitude": "100.608626"}, "createdAt": "2022-03-20T20:13:19+07:00"}, ...] |
+| Get    | /api/v1/track-locations    |  เรียกดู location ของรถขนส่งเงินทั้งหมด    |                  | [{ "id": 01, "location": {"latitude": "13.898195", "Longitude": "100.608626"}, "createdAt": "2022-03-20T20:13:19+07:00"}, ...] |
+| Update    | /api/v1/cash/{branchID}    |  อัพเดทจำนวนเงินสดที่เข้าสำนักงานใหญ่ จากสาขาย่อย (branch) ต่างๆ   |                  | {response: "success for updating"} |
 
 
 
